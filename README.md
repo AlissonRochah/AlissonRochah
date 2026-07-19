@@ -7,19 +7,19 @@ I build software that businesses trust with real money and real operations.
 
 ## What I'm building
 
-**🏠 Orbi, a Property Management SaaS (co-founder & lead engineer)**
-Multi-tenant PMS for US vacation-rental management companies. 241-table Prisma/MySQL schema, tenant isolation at the ORM layer, trust-accounting financial engine (double-entry ledgers, payout batching, OTA settlement reconciliation), Stripe Connect payments, and distribution to 60+ booking channels. I personally shipped the 157-page Next.js admin (~168K LOC) and co-built the 26-module NestJS API.
+**🏠 Orbi, a property management SaaS** (co-founder & lead engineer)
+The full operating system for US vacation-rental management companies: reservations, finances, owner statements, and distribution to 60+ booking channels (Airbnb, Vrbo, Booking.com), multi-tenant from day one. I designed the entire 241-table data model and its trust-accounting financial core, and personally shipped the 157-page admin application (~168K lines of TypeScript) plus half of the NestJS API.
 
-**⚙️ Automation & AI at one of Florida's largest vacation-rental operators (1,000+ homes)**
-Financial reconciliation engines auditing millions of dollars in monthly payouts (550+ automated tests, staged execution, full audit trails), self-hosted LLM infrastructure (vLLM on dedicated NVIDIA hardware), a retrieval-augmented guest-reply assistant with layered hallucination controls and LLM-as-judge evaluation, and two production Chrome extensions built on reverse-engineered platform APIs.
+**⚙️ Automation & AI for one of Florida's largest vacation-rental operators (1,000+ homes)**
+I'm the engineer behind the systems that audit millions of dollars in monthly payouts, provision smart-lock codes, and help answer guests. That includes financial engines backed by 550+ automated tests, a private LLM server running on in-house NVIDIA hardware, and a retrieval-augmented reply assistant that checks its own answers before a human ever sees them. When a platform had no API, I reverse-engineered it and shipped Chrome extensions on top.
 
-**💬 Before that:** co-designed and built the frontend of a multi-tenant omnichannel customer-service platform (WhatsApp + web chat unified into a real-time agent inbox) that is still in production 3+ years later.
+**💬 Before that:** co-designed a multi-tenant omnichannel support platform (WhatsApp and web chat unified into one real-time agent inbox) and built its entire frontend. Still in production 3+ years later.
 
 ## How I work
 
-- **AI-native by default.** Claude Code, agent orchestration, MCP servers, and LLM APIs are my daily toolchain, with the judgment to review everything they produce.
-- **Money-safe engineering.** Dry-run-by-default writes, exact-parity validation against sources of truth, and test suites that let automation touch financial records with zero tolerance for error.
-- **Full ownership.** From data-model design to deployed, monitored, self-healing systems.
+- **AI-native.** Claude Code, agents, MCP, and LLM APIs are my daily toolchain, always paired with the judgment to review what they produce.
+- **Safe with money.** Every automated write previews its changes first, verifies the result against the source of truth, and ships with the tests to prove it.
+- **End to end.** From the first table of the data model to deployed, monitored, self-healing systems.
 
 > Most of my production work lives in private and employer repositories. I'm happy to walk through architecture and code in a call.
 
